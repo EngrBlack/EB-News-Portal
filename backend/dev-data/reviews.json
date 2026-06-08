@@ -1,0 +1,32 @@
+[
+  {
+    "review": "Great insights into journalism.",
+    "rating": 5,
+    "user": "69cb09964be81fc2d59e0dbd",
+    "article": "69daaab17efe7617684b0b3d"
+  },
+  {
+    "review": "Very informative.",
+    "rating": 4,
+    "user": "69cb2003fba01ba0858347db",
+    "article": "69daaab17efe7617684b0b3d"
+  },
+  {
+    "review": "Helpful economic breakdown.",
+    "rating": 4,
+    "user": "69d6df94dc9d4cae3c4d7f11",
+    "article": "69daaab17efe7617684b0b3e"
+  },
+  {
+    "review": "Nice sports coverage.",
+    "rating": 5,
+    "user": "69cb09964be81fc2d59e0dbd",
+    "article": "69daaab17efe7617684b0b3f"
+  },
+  {
+    "review": "Good health tips.",
+    "rating": 4,
+    "user": "69cb2003fba01ba0858347db",
+    "article": "69daaab17efe7617684b0b40"
+  }
+]

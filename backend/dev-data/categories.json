@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Technology",
+    "description": "Latest updates on technology, innovation, startups, and digital trends.",
+    "imageUrl": "https://example.com/images/categories/technology.jpg"
+  },
+  {
+    "name": "Business",
+    "description": "Business news, market trends, startups, and financial insights.",
+    "imageUrl": "https://example.com/images/categories/business.jpg"
+  },
+  {
+    "name": "Politics",
+    "description": "Political news, government policies, elections, and public affairs.",
+    "imageUrl": "https://example.com/images/categories/politics.jpg"
+  },
+  {
+    "name": "Sports",
+    "description": "Sports news, match results, player updates, and league analysis.",
+    "imageUrl": "https://example.com/images/categories/sports.jpg"
+  },
+  {
+    "name": "Health",
+    "description": "Health tips, medical research, wellness, and lifestyle advice.",
+    "imageUrl": "https://example.com/images/categories/health.jpg"
+  },
+  {
+    "name": "Entertainment",
+    "description": "Movies, music, celebrities, and pop culture updates.",
+    "imageUrl": "https://example.com/images/categories/entertainment.jpg"
+  },
+  {
+    "name": "Education",
+    "description": "Education news, academic reforms, learning resources, and career guidance.",
+    "imageUrl": "https://example.com/images/categories/education.jpg"
+  },
+  {
+    "name": "Science",
+    "description": "Scientific discoveries, space exploration, and research breakthroughs.",
+    "imageUrl": "https://example.com/images/categories/science.jpg"
+  },
+  {
+    "name": "World",
+    "description": "International news, global events, and foreign affairs.",
+    "imageUrl": "https://example.com/images/categories/world.jpg"
+  },
+  {
+    "name": "Opinion",
+    "description": "Editorials, opinions, and expert commentary on current issues.",
+    "imageUrl": "https://example.com/images/categories/opinion.jpg"
+  }
+]

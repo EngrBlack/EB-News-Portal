@@ -1,0 +1,51 @@
+{
+  "name": "news-project",
+  "version": "1.0.0",
+  "description": "news project",
+  "license": "ISC",
+  "author": "Gabriel Uchenna",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "server": "nodemon backend/server.js",
+    "server:prod": "cross-env NODE_ENV=production nodemon backend/server.js",
+    "client": "npm run dev --prefix frontend/admin-dashboard",
+    "client:web": "npm run dev --prefix frontend/client-wed",
+    "start": "node server.js",
+    "build": "npm run build --prefix frontend/admin-dashboard",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "axios": "^1.15.2",
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.1",
+    "cloudinary": "^2.9.0",
+    "compression": "^1.8.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "cross-env": "^10.1.0",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.2.1",
+    "formidable": "^3.5.4",
+    "helmet": "^8.1.0",
+    "hpp": "^0.2.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.0.2",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "nodemailer": "^8.0.4",
+    "sharp": "^0.34.5",
+    "slugify": "^1.6.6",
+    "streamifier": "^0.1.1",
+    "validator": "^13.15.26",
+    "xss": "^1.0.15"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.11"
+  }
+}

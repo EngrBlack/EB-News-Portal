@@ -1,0 +1,114 @@
+[
+  {
+    "title": "Breaking: Technology Reshapes Modern Journalism",
+    "description": "Digital tools and AI are transforming how news is gathered, verified, and distributed across the globe.",
+    "author": "Gabriel Uchenna",
+    "category": "65a1f0c1a1f0c1a1f0c1a101",
+    "publishedAt": "2025-01-01T10:00:00.000Z",
+    "imageUrl": "https://example.com/images/tech-journalism.jpg",
+    "slug": "technology-reshapes-modern-journalism",
+    "status": "published",
+    "reviews": [
+      "5c8a34ed14eb5c17645c9108",
+      "5c8a36b714eb5c17645c910f",
+      "5c8a391f14eb5c17645c911f"
+    ]
+  },
+  {
+    "title": "Global Economy Faces New Challenges in 2025",
+    "description": "Rising inflation, currency instability, and geopolitical tensions continue to shape the global economy.",
+    "author": "Jane Doe",
+    "category": "65a1f0c1a1f0c1a1f0c1a102",
+    "publishedAt": "2025-01-03T08:30:00.000Z",
+    "imageUrl": "https://example.com/images/global-economy.jpg",
+    "slug": "global-economy-challenges-2025",
+    "status": "published",
+    "reviews": ["5c8a355b14eb5c17645c9109", "5c8a37b114eb5c17645c9111"]
+  },
+  {
+    "title": "Sports Update: Rising Stars to Watch This Season",
+    "description": "A look at young athletes making headlines and breaking records in major sports leagues.",
+    "author": "Michael Stone",
+    "category": "65a1f0c1a1f0c1a1f0c1a103",
+    "publishedAt": "2025-01-05T14:15:00.000Z",
+    "imageUrl": "https://example.com/images/sports-stars.jpg",
+    "slug": "rising-sports-stars-this-season",
+    "status": "published",
+    "reviews": ["5c8a359914eb5c17645c910a", "5c8a36a014eb5c17645c910e"]
+  },
+  {
+    "title": "Health & Wellness: Simple Habits for a Better Life",
+    "description": "Experts share daily routines that improve mental and physical well-being.",
+    "author": "Sarah Johnson",
+    "category": "65a1f0c1a1f0c1a1f0c1a104",
+    "publishedAt": "2025-01-07T09:45:00.000Z",
+    "imageUrl": "https://example.com/images/health-wellness.jpg",
+    "slug": "simple-habits-for-better-life",
+    "status": "published",
+    "reviews": ["5c8a35b614eb5c17645c910b"]
+  },
+  {
+    "title": "Politics Today: Key Policies Shaping the Nation",
+    "description": "An analysis of recent government policies and their impact on citizens.",
+    "author": "David Okoye",
+    "category": "65a1f0c1a1f0c1a1f0c1a105",
+    "publishedAt": "2025-01-10T12:00:00.000Z",
+    "imageUrl": "https://example.com/images/politics.jpg",
+    "slug": "key-policies-shaping-the-nation",
+    "status": "published",
+    "reviews": ["5c8a364c14eb5c17645c910c", "5c8a38c714eb5c17645c911b"]
+  },
+  {
+    "title": "Entertainment: Movies Everyone Is Talking About",
+    "description": "From box-office hits to indie favorites, here are the films dominating conversations.",
+    "author": "Linda Parker",
+    "category": "65a1f0c1a1f0c1a1f0c1a106",
+    "publishedAt": "2025-01-12T18:20:00.000Z",
+    "imageUrl": "https://example.com/images/movies.jpg",
+    "slug": "movies-everyone-is-talking-about",
+    "status": "published",
+    "reviews": ["5c8a37dd14eb5c17645c9113"]
+  },
+  {
+    "title": "Education Reform: What Students Should Expect",
+    "description": "Upcoming changes in the education sector and how they affect students and teachers.",
+    "author": "Ahmed Bello",
+    "category": "65a1f0c1a1f0c1a1f0c1a107",
+    "imageUrl": "https://example.com/images/education.jpg",
+    "slug": "education-reform-what-to-expect",
+    "status": "draft",
+    "reviews": []
+  },
+  {
+    "title": "Business Insights: Startups Thriving Against Odds",
+    "description": "How innovative startups are surviving economic uncertainty through smart strategies.",
+    "author": "Emily Carter",
+    "category": "65a1f0c1a1f0c1a1f0c1a108",
+    "publishedAt": "2025-01-15T11:10:00.000Z",
+    "imageUrl": "https://example.com/images/startups.jpg",
+    "slug": "startups-thriving-against-odds",
+    "status": "published",
+    "reviews": ["5c8a37f114eb5c17645c9114"]
+  },
+  {
+    "title": "Science Explained: Recent Breakthroughs You Should Know",
+    "description": "Scientists reveal discoveries that could change medicine, energy, and technology.",
+    "author": "Dr. Alex Morgan",
+    "category": "65a1f0c1a1f0c1a1f0c1a109",
+    "publishedAt": "2025-01-18T16:40:00.000Z",
+    "imageUrl": "https://example.com/images/science.jpg",
+    "slug": "recent-science-breakthroughs",
+    "status": "published",
+    "reviews": ["5c8a38da14eb5c17645c911c"]
+  },
+  {
+    "title": "Opinion: The Future of Digital Media",
+    "description": "An opinion piece on how content creators and publishers must adapt to survive.",
+    "author": "Gabriel Uchenna",
+    "category": "65a1f0c1a1f0c1a1f0c1a110",
+    "imageUrl": "https://example.com/images/digital-media.jpg",
+    "slug": "future-of-digital-media",
+    "status": "archived",
+    "reviews": ["5c8a390d14eb5c17645c911e"]
+  }
+]
